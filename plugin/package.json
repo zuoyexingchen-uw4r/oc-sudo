@@ -1,0 +1,13 @@
+{
+  "name": "opencode-sudo-mcp-client",
+  "version": "0.1.0",
+  "private": true,
+  "description": "OpenCode sudo MCP client (stdio) for Windows; pairs with sudo-server.exe for elevated command execution",
+  "type": "module",
+  "bin": {
+    "opencode-sudo-client": "./client.mjs"
+  },
+  "scripts": {
+    "test": "node ../etc/integration-test.mjs"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  // 把 D:\\path\\to\\oc-sudo 换成你本机仓库根目录（即 plugin/ 的上一级目录）的绝对路径
+  "mcp": {
+    "servers": {
+      "opencode-sudo": {
+        "type": "local",
+        "command": ["node", "D:\\path\\to\\oc-sudo\\plugin\\client.mjs"],
+        "codemode": false
+      }
+    }
+  }
+}
